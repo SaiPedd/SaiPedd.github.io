@@ -83,29 +83,6 @@ li{display:flex;gap:.7rem;align-items:baseline;margin:0 0 .4rem}
 .me .slot{aspect-ratio:4/5;display:grid;place-content:center;text-align:center;
   padding:.5rem;background:var(--paper);color:var(--soft);font-size:.7rem}
 
-/* stroop */
-.stroop{margin:.6rem 0 0;max-width:24rem}
-.word{
-  height:5.5rem;display:grid;place-content:center;
-  background:var(--card);border:1px solid var(--line);
-  font-size:1.9rem;font-weight:700;letter-spacing:.04em;
-  user-select:none;
-}
-.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin-top:.4rem}
-.keys button{
-  font:inherit;font-size:.78rem;padding:.5rem .2rem;cursor:pointer;
-  background:var(--card);border:1px solid var(--line);color:var(--ink);
-}
-.keys button:hover{border-color:var(--accent);color:var(--accent)}
-.keys button:disabled{opacity:.4;cursor:default}
-.readout{font-size:.8rem;color:var(--soft);margin-top:.5rem;min-height:1.6em}
-.go{
-  font:inherit;font-size:.8rem;background:none;border:0;padding:0;margin-top:.5rem;
-  color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:3px;
-}
-.go:hover{color:var(--accent)}
-.result{margin-top:.9rem;color:var(--soft)}
-.result b{color:var(--accent);font-weight:700}
 
 .contact{
   display:inline-block;margin-top:.2rem;
@@ -114,15 +91,8 @@ li{display:flex;gap:.7rem;align-items:baseline;margin:0 0 .4rem}
   text-decoration:none;transition:background .15s,color .15s;
 }
 .contact:hover{background:var(--accent);color:var(--paper)}
-
-footer{
-  margin-top:4rem;padding-top:1.4rem;border-top:1px solid var(--line);
-  font-size:.78rem;color:var(--soft);
-}
-
 @media (max-width:560px){
   body{font-size:14px;line-height:1.8}
-  .word{font-size:1.55rem;height:4.6rem}
 }
 </style>
 </head>
@@ -136,7 +106,6 @@ footer{
     <a href="https://www.linkedin.com/in/saipeddabuddi/">linkedin</a>
     <a href="https://github.com/SaiPedd">github</a>
     <a href="/resume.pdf">resume</a>
-    <a href="/resume-swe.pdf">swe&nbsp;resume</a>
   </p>
 
   <!-- PHOTO -->
@@ -146,7 +115,6 @@ footer{
 
   <p>
     <a href="https://www.rutgers.edu">rutgers</a> cs + business, &#39;28. spectrum scholar.
-    i like building things and then figuring out who they&#39;re actually for.
   </p>
   <p class="soft">
     now: product &amp; data strategy @spectrum reach, nyc. prev: swe @travelers.
@@ -164,9 +132,8 @@ footer{
           <span class="soft">building now. my own assistant, a purple pixel gremlin.</span>
         </summary>
         <div class="body">
-          <p>i'm bad at keeping track of dates and i'm out a lot, so i built something that keeps track for me and actually talks back.</p>
-          <p>it lives in my mac menu bar and on my phone. it tracks deadlines and job apps, sends a morning brief, and nags me about the gym. it picks one of 11 faces for every reply. runs on free cloud for $0, because i refused to pay for my own nagging.</p>
-
+          <p>i wanted an assistant that felt like a friend instead of another to-do app, so i built one with a face and a personality.</p>
+          <p>it lives in my mac menu bar and on my phone. it keeps track of deadlines and job apps, sends me a morning brief, and checks in on the gym. it picks one of 11 faces for every reply, and it runs on free cloud for $0.</p>
         </div>
       </details>
     </li>
@@ -181,9 +148,8 @@ footer{
           <span class="soft">imessage agent for roommates. hackprinceton, nov 2026.</span>
         </summary>
         <div class="body">
-          <p>splitting groceries with roommates is annoying and half the fridge goes bad. thyme lives in the group chat, no app to download: "groceries were $48.60, the chicken is just mine" and it does the math.</p>
-          <p>it also reads receipt photos and tracks expiry dates for 661 foods using usda data. the ai understands the texts, but plain code owns every number. a 2,000-case test proves the splits always add up to the cent. built with a team of 5.</p>
-
+          <p>every shared apartment has the same two fights: who owes what, and whose food went bad. we wanted to fix both where roommates already talk, the group chat. no app to download.</p>
+          <p>text it "groceries were $48.60, the chicken is just mine" or send a receipt photo, and it does the math. it also tracks expiry dates for 661 foods using usda data. the ai reads the texts, but plain code owns every number, and a 2,000-case test proves the splits always add up to the cent. built with a team of 5.</p>
         </div>
       </details>
     </li>
@@ -198,9 +164,8 @@ footer{
           <span class="soft">finance sim for students. react, typescript, sqlite.</span>
         </summary>
         <div class="body">
-          <p>most money apps assume you have money. ledger asks "what if": what if i buy this, what if i invested it instead, how fast can i kill this debt (avalanche vs snowball).</p>
+          <p>most money apps assume you already have money. i wanted one that starts where students are: what if i buy this, what if i invested it instead, how fast can i pay this off (avalanche vs snowball).</p>
           <p>deciding what <em>not</em> to claim was most of the design. it isn't financial advice, so every projection shows its assumptions on screen.</p>
-
         </div>
       </details>
     </li>
@@ -215,9 +180,8 @@ footer{
           <span class="soft">the engine behind a stock exchange. c++17.</span>
         </summary>
         <div class="body">
-          <p>every exchange has a matching engine that decides who trades with whom, and in what order. i wanted to build one myself.</p>
-          <p>prices are whole-number ticks, not decimals, so orders never fail to match on a rounding error. it handles 9.4 million orders a second with 83ns median latency, and 20 tests guard the rules that are easy to get backwards.</p>
-
+          <p>finance and code are my two worlds, and an exchange is where they meet. i wanted to know what actually happens in the microseconds after someone hits buy.</p>
+          <p>so i built the matching engine myself. prices are whole-number ticks, not decimals, so orders never fail to match on a rounding error. it handles 9.4 million orders a second with 83ns median latency, and 20 tests guard the rules that are easy to get backwards.</p>
         </div>
       </details>
     </li>
@@ -226,160 +190,17 @@ footer{
 
   <h2>lately</h2>
   <ul class="lately">
+    <li><span class="soft">playing</span> gta 6, and whatever game is next</li>
     <li><span class="soft">reading</span> becoming supernatural</li>
-    <li><span class="soft">trying</span> mornings without my phone, and yoga</li>
-    <li><span class="soft">in</span> nyc most of the week</li>
-    <li><span class="soft">looking for</span> a summer 2027 pm internship</li>
-  </ul>
-
-  <h2>something to try</h2>
-  <ul>
-    <li>
-      <details class="row" id="stroopRow">
-        <summary>
-          <span class="top">
-            <a class="name" href="#" onclick="return false">the stroop test</a>
-            <span class="pill">open</span>
-          </span>
-          <span class="soft">30 seconds. you will be slower than you think.</span>
-        </summary>
-        <div class="body">
-          <p style="margin:0 0 .6rem">
-            a word appears in a color. click the <b style="color:var(--ink)">color it's printed in</b>,
-            not the word itself. twelve rounds.
-          </p>
-
-          <div class="stroop">
-            <div class="word" id="word">ready?</div>
-            <div class="keys" id="keys">
-              <button type="button" data-c="purple" disabled>purple</button>
-              <button type="button" data-c="teal" disabled>teal</button>
-              <button type="button" data-c="amber" disabled>amber</button>
-              <button type="button" data-c="rose" disabled>rose</button>
-            </div>
-            <div class="readout" id="readout"></div>
-            <button class="go" id="go" type="button">start</button>
-            <div class="result" id="result"></div>
-          </div>
-        </div>
-      </details>
-    </li>
+    <li><span class="soft">moving</span> gym and yoga</li>
+    <li><span class="soft">trying</span> something new every day</li>
   </ul>
 
   <h2>reach out</h2>
-  <p><a class="contact" href="mailto:saisahasra.pedd@gmail.com">saisahasra.pedd@gmail.com</a></p>
-
-  <footer>
-    <span id="year"></span>
-  </footer>
+  <p><a class="contact" href="mailto:saisahasra2k6@gmail.com">saisahasra2k6@gmail.com</a></p>
 
 </main>
 
-<script>
-document.getElementById('year').textContent = new Date().getFullYear();
 
-/* ── stroop test ── */
-(function () {
-  const COLORS = {
-    purple:'#7C3AED', teal:'#0F766E', amber:'#B45309', rose:'#BE185D'
-  };
-  const NAMES = Object.keys(COLORS);
-  const ROUNDS = 12;
-
-  const wordEl = document.getElementById('word');
-  const keysEl = document.getElementById('keys');
-  const readEl = document.getElementById('readout');
-  const goEl   = document.getElementById('go');
-  const resEl  = document.getElementById('result');
-  if (!wordEl) return;
-
-  const btns = [...keysEl.querySelectorAll('button')];
-  let trials = [], i = 0, t0 = 0, live = false;
-  const con = [], incon = [];
-  let wrong = 0;
-
-  const shuffle = a => a.sort(() => Math.random() - .5);
-  const pick = a => a[Math.floor(Math.random() * a.length)];
-
-  function makeTrials(){
-    const list = [];
-    for (let k = 0; k < ROUNDS; k++){
-      const congruent = k % 2 === 0;          // half and half
-      const ink = pick(NAMES);
-      let label = ink;
-      if (!congruent){
-        label = pick(NAMES.filter(n => n !== ink));
-      }
-      list.push({ label, ink, congruent });
-    }
-    return shuffle(list);
-  }
-
-  function start(){
-    trials = makeTrials(); i = 0; wrong = 0;
-    con.length = 0; incon.length = 0;
-    resEl.textContent = '';
-    goEl.hidden = true;
-    btns.forEach(b => b.disabled = false);
-    live = true;
-    next();
-  }
-
-  function next(){
-    if (i >= trials.length) return finish();
-    const t = trials[i];
-    wordEl.textContent = t.label;
-    wordEl.style.color = COLORS[t.ink];
-    readEl.textContent = `${i + 1} / ${ROUNDS}`;
-    t0 = performance.now();
-  }
-
-  function answer(choice){
-    if (!live) return;
-    const t = trials[i];
-    const rt = performance.now() - t0;
-    if (choice === t.ink){
-      (t.congruent ? con : incon).push(rt);
-      i++;
-      next();
-    } else {
-      wrong++;
-      readEl.textContent = `${i + 1} / ${ROUNDS} — not that one`;
-    }
-  }
-
-  function mean(a){ return a.reduce((s,x) => s + x, 0) / (a.length || 1); }
-
-  function finish(){
-    live = false;
-    btns.forEach(b => b.disabled = true);
-    wordEl.textContent = 'done';
-    wordEl.style.color = 'var(--ink)';
-    readEl.textContent = '';
-    goEl.hidden = false;
-    goEl.textContent = 'again';
-
-    const c = mean(con), ic = mean(incon), diff = ic - c;
-    resEl.innerHTML =
-      `matching: <b>${c.toFixed(0)}ms</b> &nbsp; mismatched: <b>${ic.toFixed(0)}ms</b><br>` +
-      `you were <b>${diff > 0 ? '+' : ''}${diff.toFixed(0)}ms</b> slower when the word disagreed` +
-      (wrong ? ` &nbsp;(${wrong} misclick${wrong > 1 ? 's' : ''})` : '') +
-      `<br><br>that gap is the stroop effect, first published in 1935. reading is ` +
-      `so automatic that you can't switch it off — the word gets processed whether ` +
-      `you want it or not, and then your brain has to throw the answer away. the ` +
-      `delay is the cost of overriding something you never chose to do. it shows up ` +
-      `in almost everyone, and knowing about it doesn't make it go away. try again ` +
-      `and watch it not help.`;
-  }
-
-  btns.forEach(b => b.addEventListener('click', () => answer(b.dataset.c)));
-  goEl.addEventListener('click', start);
-
-  document.addEventListener('keydown', e => {
-    const idx = Number(e.key) - 1;
-    if (idx >= 0 && idx < btns.length && !btns[idx].disabled) answer(btns[idx].dataset.c);
-  });
-})();
-</script>
 </body>
 </html>
