@@ -68,6 +68,10 @@ li{display:flex;gap:.7rem;align-items:baseline;margin:0 0 .4rem}
   padding:0 .5rem;line-height:1.6;
 }
 .row[open] > summary .pill{color:var(--accent);border-color:var(--accent)}
+.row .body p{margin:0 0 .7rem}
+.row .body p:last-child{margin:0}
+.lately li{gap:1rem}
+.lately .soft{min-width:6.5rem;flex:none}
 .row .body{
   color:var(--soft);border-left:2px solid var(--line);
   padding:.2rem 0 .4rem .9rem;margin:.2rem 0 1.2rem 1.4rem;max-width:36rem;
@@ -155,14 +159,14 @@ footer{
         <summary>
           <span class="top">
             <span class="name">bujji</span>
-            <span class="pill">building now</span>
+            <span class="pill">why</span>
           </span>
-          <span class="soft">my own always-on assistant. a purple pixel gremlin.</span>
+          <span class="soft">building now. my own assistant, a purple pixel gremlin.</span>
         </summary>
         <div class="body">
-          lives in my mac menu bar and on my phone. tracks deadlines and job apps,
-          sends a morning brief, nags me about the gym. picks one of 11 faces for
-          every reply. runs on free cloud, costs $0.
+          <p>i'm bad at keeping track of dates and i'm out a lot, so i built something that keeps track for me and actually talks back.</p>
+          <p>it lives in my mac menu bar and on my phone. it tracks deadlines and job apps, sends a morning brief, and nags me about the gym. it picks one of 11 faces for every reply. runs on free cloud for $0, because i refused to pay for my own nagging.</p>
+
         </div>
       </details>
     </li>
@@ -172,43 +176,60 @@ footer{
         <summary>
           <span class="top">
             <a class="name" href="https://github.com/SaiPedd/Thyme">thyme</a>
-            <span class="pill">more</span>
+            <span class="pill">why</span>
           </span>
-          <span class="soft">imessage agent that splits grocery bills. hackprinceton, nov 2026.</span>
+          <span class="soft">imessage agent for roommates. hackprinceton, nov 2026.</span>
         </summary>
         <div class="body">
-          text it a receipt photo and it splits the bill to the cent, then tracks what in your fridge is about to expire. team of 5. the model calls tools, but code owns every number: a 2,000-case property test checks the splits.
+          <p>splitting groceries with roommates is annoying and half the fridge goes bad. thyme lives in the group chat, no app to download: "groceries were $48.60, the chicken is just mine" and it does the math.</p>
+          <p>it also reads receipt photos and tracks expiry dates for 661 foods using usda data. the ai understands the texts, but plain code owns every number. a 2,000-case test proves the splits always add up to the cent. built with a team of 5.</p>
+
         </div>
       </details>
     </li>
+
     <li>
       <details class="row">
         <summary>
           <span class="top">
             <a class="name" href="https://github.com/SaiPedd/Ledger-">ledger</a>
-            <span class="pill">more</span>
+            <span class="pill">why</span>
           </span>
           <span class="soft">finance sim for students. react, typescript, sqlite.</span>
         </summary>
         <div class="body">
-          what-if scenarios and debt payoff plans (avalanche vs snowball). deciding what <em>not</em> to claim was most of the design. every projection states its assumptions on screen.
+          <p>most money apps assume you have money. ledger asks "what if": what if i buy this, what if i invested it instead, how fast can i kill this debt (avalanche vs snowball).</p>
+          <p>deciding what <em>not</em> to claim was most of the design. it isn't financial advice, so every projection shows its assumptions on screen.</p>
+
         </div>
       </details>
     </li>
+
     <li>
       <details class="row">
         <summary>
           <span class="top">
             <a class="name" href="https://github.com/SaiPedd/orderbook">orderbook</a>
-            <span class="pill">more</span>
+            <span class="pill">why</span>
           </span>
-          <span class="soft">limit order book matching engine. c++17.</span>
+          <span class="soft">the engine behind a stock exchange. c++17.</span>
         </summary>
         <div class="body">
-          price-time priority matching with partial fills and cancels. 9.4m orders/sec, 83ns median latency on a 1m-order synthetic workload.
+          <p>every exchange has a matching engine that decides who trades with whom, and in what order. i wanted to build one myself.</p>
+          <p>prices are whole-number ticks, not decimals, so orders never fail to match on a rounding error. it handles 9.4 million orders a second with 83ns median latency, and 20 tests guard the rules that are easy to get backwards.</p>
+
         </div>
       </details>
     </li>
+
+  </ul>
+
+  <h2>lately</h2>
+  <ul class="lately">
+    <li><span class="soft">reading</span> becoming supernatural</li>
+    <li><span class="soft">trying</span> mornings without my phone, and yoga</li>
+    <li><span class="soft">in</span> nyc most of the week</li>
+    <li><span class="soft">looking for</span> a summer 2027 pm internship</li>
   </ul>
 
   <h2>something to try</h2>
